@@ -13,14 +13,25 @@
     "experimentalDecorators": true,
     "importHelpers": true,
     "target": "ES2022",
-    "module": "preserve"
+    "module": "preserve",
+    "paths": {
+      "@workspace/ui-components": ["projects/library/ui-components/src/public-api.ts"],
+    },
   },
   "angularCompilerOptions": {
     "enableI18nLegacyMessageIdFormat": false,
     "strictInjectionParameters": true,
     "strictInputAccessModifiers": true,
     "typeCheckHostBindings": true,
-    "strictTemplates": true
+    "strictTemplates": true,
   },
-  "files": []
+  "files": [],
+  "references": [
+    { "path": "./projects/apps/shell/tsconfig.app.json" },
+    { "path": "./projects/apps/mfe1/tsconfig.app.json" },
+    { "path": "./projects/apps/mfe2/tsconfig.app.json" },
+    { "path": "./projects/apps/showcase/tsconfig.app.json" },
+    { "path": "./projects/libraries/ui-components/tsconfig.lib.json" },
+    { "path": "./projects/libraries/ui-components/tsconfig.spec.json" },
+  ],
 }
